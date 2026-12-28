@@ -1,0 +1,6 @@
+{
+  "name": "Strata",
+  "description": "Offline-first local project, issue, and cycle tracker inspired by Plane with smart local push notifications and JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

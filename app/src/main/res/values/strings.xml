@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Strata</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_board">Board</string>
+    <string name="nav_cycles">Cycles</string>
+    <string name="nav_inbox">Inbox</string>
+    <string name="offline_badge">Offline Vault</string>
+    <string name="action_new_issue">New issue</string>
+    <string name="action_new_project">New project</string>
+    <string name="action_new_cycle">New cycle</string>
+    <string name="action_back">Navigate back</string>
+    <string name="action_search">Search issues</string>
+    <string name="action_settings">Workspace settings</string>
+    <string name="action_share">Share issue</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_done">Done</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="notification_channel_reminders_name">Issue Reminders</string>
+    <string name="notification_channel_reminders_desc">Scheduled local reminders for due issues and tasks</string>
+    <string name="notification_channel_digest_name">Daily Focus Digest</string>
+    <string name="notification_channel_digest_desc">Local morning summary of open urgent and due tasks</string>
+    <string name="hero_banner_desc">Strata workspace header artwork</string>
+    <string name="empty_inbox_desc">No unread notifications illustration</string>
+</resources>
